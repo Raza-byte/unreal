@@ -1,0 +1,28 @@
+{
+  "total_cves": 19258,
+  "cves_with_exploit": 31,
+  "cves_without_exploit": 19227,
+  "exploit_coverage_pct": 0.16,
+  "splits": {
+    "train": {
+      "total": 15406,
+      "with_exploit": 22
+    },
+    "val": {
+      "total": 1925,
+      "with_exploit": 5
+    },
+    "test": {
+      "total": 1927,
+      "with_exploit": 4
+    }
+  },
+  "outputs": {
+    "full_jsonl": "D:\\academics\\Internship\\DigiInn360\\Self Healing Malware\\Dataset 2\\output\\training\\cve_exploit_dataset.jsonl",
+    "summary_csv": "D:\\academics\\Internship\\DigiInn360\\Self Healing Malware\\Dataset 2\\output\\training\\cve_exploit_summary.csv",
+    "positive_jsonl": "D:\\academics\\Internship\\DigiInn360\\Self Healing Malware\\Dataset 2\\output\\training\\cve_exploit_positive.jsonl",
+    "train": "D:\\academics\\Internship\\DigiInn360\\Self Healing Malware\\Dataset 2\\output\\training\\train.jsonl",
+    "val": "D:\\academics\\Internship\\DigiInn360\\Self Healing Malware\\Dataset 2\\output\\training\\val.jsonl",
+    "test": "D:\\academics\\Internship\\DigiInn360\\Self Healing Malware\\Dataset 2\\output\\training\\test.jsonl"
+  }
+}

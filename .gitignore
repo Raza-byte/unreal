@@ -1,0 +1,8 @@
+# Exploit-DB mirror is cloned locally; not tracked in this repo
+exploitDB/
+
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+.env
